@@ -33,7 +33,7 @@ namespace evai::server::api
 namespace
 {
 
-constexpr std::size_t download_worker_limit = 8;
+constexpr std::size_t download_worker_limit = 64;
 constexpr std::string_view manifest_repo_key = "repo";
 constexpr std::string_view manifest_voice_key = "voice";
 constexpr std::string_view manifest_files_key = "files";
