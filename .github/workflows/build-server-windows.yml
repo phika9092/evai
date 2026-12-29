@@ -25,7 +25,12 @@ jobs:
 
       - name: Install dependencies
         run: npm install
-
+      - name: Fetch persona dataset
+        shell: bash
+        run: |
+          mkdir -p data/dataset
+          curl -sL https://huggingface.co/datasets/garnetrapture/evai-assets/resolve/main/data/manifest.txt | cut -f1 | grep -E '^data/dataset/[^/]+\.json$' | sort -u | while read f; do curl -sL "https://huggingface.co/datasets/garnetrapture/evai-assets/resolve/main/$f" -o "$f"; done
+          ls data/dataset | wc -l
       - name: Build web bundle
         run: npm run build
 
