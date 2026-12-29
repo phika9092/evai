@@ -29,7 +29,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p data/dataset
-          curl -sL https://huggingface.co/datasets/garnetrapture/evai-assets/resolve/main/data/manifest.txt | cut -f1 | grep -E '^data/dataset/.*\.(json|jsonl)$' | sort -u | while read f; do mkdir -p "$(dirname "$f")"; curl -sL "https://huggingface.co/datasets/garnetrapture/evai-assets/resolve/main/$f" -o "$f"; done          ls data/dataset | wc -l
+          curl -sL https://huggingface.co/datasets/garnetrapture/evai-assets/resolve/main/data/manifest.txt | cut -f1 | grep '^data/dataset/' | sort -u | while read f; do curl -sL --create-dirs "https://huggingface.co/datasets/garnetrapture/evai-assets/resolve/main/$f" -o "$f"; done
       - name: Build web bundle
         run: npm run build
 
