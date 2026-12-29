@@ -69,27 +69,27 @@ export const PERSONA_REHEARSAL_MARKER = "[REHEARSAL]";
 
 export const PERSONA_OUTPUT_LANGUAGE_NAME: Record<AppLanguage, string> = {
   ko: "Korean",
-  en: "English",
+  en: "Japanese",
   zh_cn: "Simplified Chinese",
 };
 
 export const PERSONA_OUTPUT_LANGUAGE_RULE: Record<AppLanguage, string> = {
   ko: 'Write every word of "messages", "action" and "inner_thought" in Korean written in Hangul, choosing Korean words for everything you name, feel and do.',
-  en: 'Write every word of "messages", "action" and "inner_thought" in English, choosing English words for everything you name, feel and do.',
+  en: 'Write every word of "messages", "action" and "inner_thought" in Japanese, choosing Japanese words for everything you name, feel and do.',
   zh_cn:
     'Write every word of "messages", "action" and "inner_thought" in Simplified Chinese characters, choosing Chinese words for everything you name, feel and do.',
 };
 
 export const PERSONA_INNER_LANGUAGE_RULE: Record<AppLanguage, string> = {
   ko: "Write every line in Korean written in Hangul, choosing Korean words for everything.",
-  en: "Write every line in English, choosing English words for everything.",
+  en: "Write every line in Japanese, choosing Japanese words for everything.",
   zh_cn:
     "Write every line in Simplified Chinese characters, choosing Chinese words for everything.",
 };
 
 const DEFAULT_ADDRESS_TERM_BY_LANGUAGE: Record<AppLanguage, string> = {
   ko: "구원자",
-  en: "Savior",
+  en: "救世主",
   zh_cn: "救援者",
 };
 
